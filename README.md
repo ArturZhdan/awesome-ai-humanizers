@@ -47,6 +47,7 @@ The AI text humanizer ecosystem is growing fast. This list brings together the b
 | [**Phrasly.ai**](https://phrasly.ai/) | ✅ Limited | AI humanizer with academic, professional, and casual modes. |
 | [**WriteHuman**](https://writehuman.ai/) | ✅ Limited | AI humanizer and AI detector in one platform. |
 | [**AISEO**](https://aiseo.ai/) | ✅ Limited | AI writing assistant with humanizer, paraphraser, and SEO tools. |
+| [**Humanize Max**](https://humanizemax.ai/) | 🟢 Limited | AI tool that makes AI-generated text sound more natural and human. |
 
 ## 🔍 AI Detection Tools
 
